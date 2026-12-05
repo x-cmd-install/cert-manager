@@ -14,14 +14,14 @@ x install cert-manager
 
 ## 代码洞察
 
-合计: **224,235** 行代码（覆盖前 5 种语言、共 **1117** 个文件）。
+合计: **224,485** 行代码（覆盖前 5 种语言、共 **1117** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 186,292 | 35,874 | 21,536 | 954 |
-| Yaml | 31,992 | 1,458 | 565 | 103 |
-| Json | 2,602 | 0 | 0 | 6 |
-| Makefile | 1,818 | 1,424 | 530 | 33 |
+| Go | 186,384 | 35,879 | 21,537 | 954 |
+| Yaml | 32,097 | 1,493 | 576 | 103 |
+| Json | 2,627 | 0 | 0 | 6 |
+| Makefile | 1,829 | 1,426 | 531 | 33 |
 | Sh | 965 | 566 | 306 | 21 |
 
 ## OpenSSF Scorecard 评分
@@ -31,8 +31,8 @@ x install cert-manager
 评分最低的几项:
 
 - **Packaging** (-1/10) — packaging workflow not detected
+- **SAST** (0/10) — SAST tool is not run on all commits -- score normalized to 0
 - **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
-- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 
 ## 源代码
 
@@ -43,27 +43,27 @@ x install cert-manager
 ## 发布
 
 - **最新版本**: `v1.22.0-alpha.0` (2026-10-28)
-- **最近提交**: 2026-12-04
+- **最近提交**: 2026-12-05
 - **Release 含资产**: 2 个
 
 ## 流行度
 
-- **Star**: 14,188 · **Fork**: 2,521 · **开放 issue**: 3,870 · **贡献者**: 561
+- **Star**: 14,190 · **Fork**: 2,524 · **开放 issue**: 3,874 · **贡献者**: 562
 
 ## 累计统计
 
-- **发布数**: 260 · **已合并 PR**: 4406 · **开放 PR**: 122 · **已关闭 issue**: 3711 · **开放 issue**: 159 · **提交数**: 11739
+- **发布数**: 260 · **已合并 PR**: 4409 · **开放 PR**: 125 · **已关闭 issue**: 3712 · **开放 issue**: 162 · **提交数**: 11744
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 66 | 22 | 5 | 18 | 123 |
-| last60d | 2026-10-05 | 3 | 151 | 38 | 15 | 23 | 247 |
-| 90d | 2026-09-05 | 5 | 245 | 50 | 28 | 30 | 371 |
-| last180d | 2026-06-07 | 11 | 526 | 77 | 66 | 55 | 829 |
-| 360d | 2025-12-09 | 24 | 867 | 103 | 116 | 88 | 1473 |
-| last720d | 2024-12-14 | 48 | 1345 | 115 | 301 | 124 | 2531 |
+| 30d | 2026-11-05 | 1 | 65 | 28 | 5 | 21 | 129 |
+| last60d | 2026-10-06 | 3 | 151 | 42 | 16 | 26 | 253 |
+| 90d | 2026-09-06 | 5 | 244 | 55 | 29 | 33 | 377 |
+| last180d | 2026-06-08 | 11 | 523 | 81 | 65 | 58 | 835 |
+| 360d | 2025-12-10 | 22 | 868 | 107 | 116 | 91 | 1479 |
+| last720d | 2024-12-15 | 48 | 1348 | 118 | 301 | 127 | 2536 |
 
 ## Release 资产
 
@@ -81,4 +81,4 @@ cert-manager 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261204.yml` · 2026-12-04T01:19:11Z._
+_数据快照: `data/card/261205.yml` · 2026-12-05T07:59:21Z._
