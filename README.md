@@ -14,25 +14,25 @@ x install cert-manager
 
 ## Code insight
 
-Total: **224,485** lines of code across **1117** files in the top 5 languages.
+Total: **226,440** lines of code across **1117** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 186,384 | 35,879 | 21,537 | 954 |
-| Yaml | 32,097 | 1,490 | 576 | 103 |
+| Go | 188,267 | 36,227 | 21,686 | 954 |
+| Yaml | 32,131 | 1,497 | 578 | 103 |
 | Json | 2,627 | 0 | 0 | 6 |
 | Makefile | 1,829 | 1,426 | 531 | 33 |
-| Sh | 965 | 566 | 306 | 21 |
+| Sh | 1,003 | 593 | 324 | 21 |
 
 ## OpenSSF Scorecard
 
-Overall score: **8.5 / 10**
+Overall score: **8.4 / 10**
 
 Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 - **SAST** (0/10) — SAST tool is not run on all commits -- score normalized to 0
-- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.22.0-alpha.0` (2026-10-28)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-10
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 14,199 · **Forks**: 2,528 · **Open issues**: 3,877 · **Contributors**: 563
+- **Stars**: 14,204 · **Forks**: 2,529 · **Open issues**: 3,877 · **Contributors**: 568
 
 ## Totals (cumulative)
 
-- **Releases**: 260 · **Merged PRs**: 4414 · **Open PRs**: 133 · **Closed issues**: 3715 · **Open issues**: 162 · **Commits**: 11752
+- **Releases**: 260 · **Merged PRs**: 4435 · **Open PRs**: 125 · **Closed issues**: 3719 · **Open issues**: 158 · **Commits**: 11785
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 59 | 36 | 5 | 21 | 108 |
-| last60d | 2026-10-10 | 3 | 140 | 46 | 16 | 27 | 217 |
-| 90d | 2026-09-10 | 5 | 221 | 59 | 25 | 33 | 343 |
-| last180d | 2026-06-12 | 10 | 523 | 89 | 64 | 61 | 820 |
-| 360d | 2025-12-14 | 22 | 866 | 114 | 116 | 93 | 1463 |
-| last720d | 2024-12-19 | 48 | 1350 | 126 | 303 | 126 | 2540 |
+| 30d | 2026-11-10 | 1 | 76 | 30 | 7 | 18 | 149 |
+| last60d | 2026-10-11 | 3 | 155 | 40 | 17 | 25 | 258 |
+| 90d | 2026-09-11 | 5 | 233 | 53 | 27 | 31 | 384 |
+| last180d | 2026-06-13 | 10 | 542 | 80 | 69 | 56 | 861 |
+| 360d | 2025-12-15 | 22 | 887 | 106 | 121 | 88 | 1504 |
+| last720d | 2024-12-20 | 48 | 1370 | 118 | 307 | 122 | 2570 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for cert-manager lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:48:03Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:06:17Z._
