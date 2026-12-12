@@ -14,12 +14,12 @@ x install cert-manager
 
 ## Code insight
 
-Total: **227,107** lines of code across **1117** files in the top 5 languages.
+Total: **227,109** lines of code across **1117** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 188,926 | 36,310 | 21,730 | 954 |
-| Yaml | 32,139 | 1,497 | 578 | 103 |
+| Go | 188,926 | 36,314 | 21,730 | 954 |
+| Yaml | 32,141 | 1,497 | 578 | 103 |
 | Json | 2,627 | 0 | 0 | 6 |
 | Makefile | 1,829 | 1,426 | 531 | 33 |
 | Sh | 1,003 | 593 | 324 | 21 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 14,206 · **Forks**: 2,528 · **Open issues**: 3,879 · **Contributors**: 571
+- **Stars**: 14,205 · **Forks**: 2,530 · **Open issues**: 3,879 · **Contributors**: 571
 
 ## Totals (cumulative)
 
-- **Releases**: 261 · **Merged PRs**: 4444 · **Open PRs**: 121 · **Closed issues**: 3724 · **Open issues**: 155 · **Commits**: 11795
+- **Releases**: 261 · **Merged PRs**: 4447 · **Open PRs**: 123 · **Closed issues**: 3724 · **Open issues**: 155 · **Commits**: 11797
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 2 | 81 | 28 | 9 | 18 | 159 |
-| last60d | 2026-10-12 | 4 | 161 | 38 | 18 | 25 | 268 |
-| 90d | 2026-09-12 | 5 | 239 | 51 | 29 | 31 | 394 |
-| last180d | 2026-06-14 | 11 | 550 | 76 | 71 | 55 | 875 |
-| 360d | 2025-12-16 | 23 | 895 | 102 | 124 | 87 | 1518 |
-| last720d | 2024-12-21 | 49 | 1380 | 114 | 312 | 119 | 2578 |
+| 30d | 2026-11-12 | 2 | 79 | 29 | 9 | 16 | 162 |
+| last60d | 2026-10-13 | 4 | 160 | 40 | 18 | 25 | 271 |
+| 90d | 2026-09-13 | 5 | 242 | 52 | 27 | 30 | 397 |
+| last180d | 2026-06-15 | 11 | 553 | 78 | 71 | 55 | 878 |
+| 360d | 2025-12-17 | 23 | 897 | 104 | 124 | 87 | 1521 |
+| last720d | 2024-12-22 | 49 | 1382 | 116 | 312 | 119 | 2580 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for cert-manager lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:31:44Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:48:34Z._
