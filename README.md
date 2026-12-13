@@ -14,14 +14,14 @@ x install cert-manager
 
 ## Code insight
 
-Total: **227,109** lines of code across **1117** files in the top 5 languages.
+Total: **227,112** lines of code across **1117** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Go | 188,926 | 36,314 | 21,730 | 954 |
-| Yaml | 32,141 | 1,497 | 578 | 103 |
+| Yaml | 32,141 | 1,500 | 578 | 103 |
 | Json | 2,627 | 0 | 0 | 6 |
-| Makefile | 1,829 | 1,426 | 531 | 33 |
+| Makefile | 1,832 | 1,438 | 531 | 33 |
 | Sh | 1,003 | 593 | 324 | 21 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.22.0-beta.0` (2026-10-28)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-13
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 14,205 · **Forks**: 2,530 · **Open issues**: 3,879 · **Contributors**: 571
+- **Stars**: 14,206 · **Forks**: 2,533 · **Open issues**: 3,879 · **Contributors**: 571
 
 ## Totals (cumulative)
 
-- **Releases**: 261 · **Merged PRs**: 4447 · **Open PRs**: 123 · **Closed issues**: 3724 · **Open issues**: 155 · **Commits**: 11797
+- **Releases**: 261 · **Merged PRs**: 4451 · **Open PRs**: 122 · **Closed issues**: 3724 · **Open issues**: 155 · **Commits**: 11801
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 2 | 79 | 29 | 9 | 16 | 162 |
-| last60d | 2026-10-13 | 4 | 160 | 40 | 18 | 25 | 271 |
-| 90d | 2026-09-13 | 5 | 242 | 52 | 27 | 30 | 397 |
-| last180d | 2026-06-15 | 11 | 553 | 78 | 71 | 55 | 878 |
-| 360d | 2025-12-17 | 23 | 897 | 104 | 124 | 87 | 1521 |
-| last720d | 2024-12-22 | 49 | 1382 | 116 | 312 | 119 | 2580 |
+| 30d | 2026-11-13 | 2 | 79 | 27 | 8 | 16 | 147 |
+| last60d | 2026-10-14 | 4 | 158 | 39 | 18 | 25 | 264 |
+| 90d | 2026-09-14 | 5 | 243 | 51 | 27 | 30 | 373 |
+| last180d | 2026-06-16 | 11 | 554 | 77 | 71 | 55 | 846 |
+| 360d | 2025-12-18 | 23 | 897 | 103 | 122 | 87 | 1506 |
+| last720d | 2024-12-23 | 49 | 1386 | 115 | 312 | 119 | 2583 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for cert-manager lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:48:34Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:37:39Z._
