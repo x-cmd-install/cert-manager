@@ -31,7 +31,7 @@ Overall score: **8.5 / 10**
 Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
-- **SAST** (0/10) — SAST tool is not run on all commits -- score normalized to 0
+- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 - **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 
 ## Source
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.22.0` (2026-12-17)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-19
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 14,215 · **Forks**: 2,541 · **Open issues**: 3,881 · **Contributors**: 571
+- **Stars**: 14,214 · **Forks**: 2,545 · **Open issues**: 3,881 · **Contributors**: 571
 
 ## Totals (cumulative)
 
-- **Releases**: 263 · **Merged PRs**: 4475 · **Open PRs**: 124 · **Closed issues**: 3730 · **Open issues**: 151 · **Commits**: 11825
+- **Releases**: 263 · **Merged PRs**: 4480 · **Open PRs**: 129 · **Closed issues**: 3731 · **Open issues**: 150 · **Commits**: 11835
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 4 | 91 | 31 | 10 | 12 | 176 |
-| last60d | 2026-10-19 | 6 | 178 | 39 | 22 | 22 | 293 |
-| 90d | 2026-09-19 | 6 | 251 | 51 | 28 | 27 | 402 |
-| last180d | 2026-06-21 | 13 | 561 | 78 | 74 | 51 | 875 |
-| 360d | 2025-12-23 | 25 | 917 | 105 | 125 | 83 | 1535 |
-| last720d | 2024-12-28 | 51 | 1410 | 117 | 316 | 115 | 2607 |
+| 30d | 2026-11-19 | 4 | 93 | 36 | 9 | 11 | 187 |
+| last60d | 2026-10-20 | 6 | 179 | 43 | 23 | 21 | 304 |
+| 90d | 2026-09-20 | 6 | 254 | 56 | 29 | 26 | 413 |
+| last180d | 2026-06-22 | 13 | 562 | 83 | 74 | 50 | 886 |
+| 360d | 2025-12-24 | 25 | 921 | 110 | 126 | 82 | 1546 |
+| last720d | 2024-12-29 | 51 | 1415 | 122 | 317 | 114 | 2617 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for cert-manager lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:34:04Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:24:40Z._

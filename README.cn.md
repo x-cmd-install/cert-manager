@@ -31,7 +31,7 @@ x install cert-manager
 评分最低的几项:
 
 - **Packaging** (-1/10) — packaging workflow not detected
-- **SAST** (0/10) — SAST tool is not run on all commits -- score normalized to 0
+- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 - **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 
 ## 源代码
@@ -43,27 +43,27 @@ x install cert-manager
 ## 发布
 
 - **最新版本**: `v1.22.0` (2026-12-17)
-- **最近提交**: 2026-12-17
+- **最近提交**: 2026-12-19
 - **Release 含资产**: 2 个
 
 ## 流行度
 
-- **Star**: 14,215 · **Fork**: 2,541 · **开放 issue**: 3,881 · **贡献者**: 571
+- **Star**: 14,214 · **Fork**: 2,545 · **开放 issue**: 3,881 · **贡献者**: 571
 
 ## 累计统计
 
-- **发布数**: 263 · **已合并 PR**: 4475 · **开放 PR**: 124 · **已关闭 issue**: 3730 · **开放 issue**: 151 · **提交数**: 11825
+- **发布数**: 263 · **已合并 PR**: 4480 · **开放 PR**: 129 · **已关闭 issue**: 3731 · **开放 issue**: 150 · **提交数**: 11835
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 4 | 91 | 31 | 10 | 12 | 176 |
-| last60d | 2026-10-19 | 6 | 178 | 39 | 22 | 22 | 293 |
-| 90d | 2026-09-19 | 6 | 251 | 51 | 28 | 27 | 402 |
-| last180d | 2026-06-21 | 13 | 561 | 78 | 74 | 51 | 875 |
-| 360d | 2025-12-23 | 25 | 917 | 105 | 125 | 83 | 1535 |
-| last720d | 2024-12-28 | 51 | 1410 | 117 | 316 | 115 | 2607 |
+| 30d | 2026-11-19 | 4 | 93 | 36 | 9 | 11 | 187 |
+| last60d | 2026-10-20 | 6 | 179 | 43 | 23 | 21 | 304 |
+| 90d | 2026-09-20 | 6 | 254 | 56 | 29 | 26 | 413 |
+| last180d | 2026-06-22 | 13 | 562 | 83 | 74 | 50 | 886 |
+| 360d | 2025-12-24 | 25 | 921 | 110 | 126 | 82 | 1546 |
+| last720d | 2024-12-29 | 51 | 1415 | 122 | 317 | 114 | 2617 |
 
 ## Release 资产
 
@@ -81,4 +81,4 @@ cert-manager 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261218.yml` · 2026-12-18T05:34:05Z._
+_数据快照: `data/card/261219.yml` · 2026-12-19T05:24:41Z._
