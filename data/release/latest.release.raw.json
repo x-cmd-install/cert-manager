@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1006066,
       "digest": "sha256:176cc64b25b0fe068bc2e5f474d29e0e2f11114d1cc9e313dd5e5035be48cf1c",
-      "download_count": 42535,
+      "download_count": 52860,
       "created_at": "2026-12-17T16:10:22Z",
       "updated_at": "2026-12-17T16:10:22Z",
       "browser_download_url": "https://github.com/cert-manager/cert-manager/releases/download/v1.22.0/cert-manager.crds.yaml"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1042978,
       "digest": "sha256:31988d40b809e2a07393c3fbcb954601bc262fb50e2c6bfb394f8acf57a348fd",
-      "download_count": 35958,
+      "download_count": 46151,
       "created_at": "2026-12-17T16:10:23Z",
       "updated_at": "2026-12-17T16:10:23Z",
       "browser_download_url": "https://github.com/cert-manager/cert-manager/releases/download/v1.22.0/cert-manager.yaml"
