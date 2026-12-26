@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.22.0` (2026-12-17)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-26
 - **Assets in release**: 2
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 263 · **Merged PRs**: 4504 · **Open PRs**: 142 · **Closed issues**: 3740 · **Open issues**: 151 · **Commits**: 11882
+- **Releases**: 263 · **Merged PRs**: 4505 · **Open PRs**: 142 · **Closed issues**: 3740 · **Open issues**: 151 · **Commits**: 11884
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 3 | 93 | 50 | 7 | 18 | 187 |
-| last60d | 2026-10-26 | 5 | 184 | 58 | 17 | 30 | 326 |
-| 90d | 2026-09-26 | 6 | 269 | 70 | 29 | 34 | 448 |
-| last180d | 2026-06-28 | 11 | 563 | 97 | 75 | 57 | 894 |
-| 360d | 2025-12-30 | 25 | 941 | 124 | 130 | 84 | 1592 |
-| last720d | 2025-01-04 | 51 | 1433 | 136 | 322 | 117 | 2654 |
+| 30d | 2026-11-26 | 3 | 91 | 48 | 7 | 17 | 189 |
+| last60d | 2026-10-27 | 5 | 183 | 57 | 17 | 30 | 328 |
+| 90d | 2026-09-27 | 6 | 265 | 70 | 29 | 34 | 450 |
+| last180d | 2026-06-29 | 11 | 559 | 97 | 75 | 56 | 896 |
+| 360d | 2025-12-31 | 25 | 942 | 124 | 130 | 84 | 1594 |
+| last720d | 2025-01-05 | 51 | 1433 | 136 | 322 | 117 | 2656 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for cert-manager lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:21:40Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:08:49Z._
