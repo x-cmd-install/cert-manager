@@ -31,8 +31,8 @@ x install cert-manager
 评分最低的几项:
 
 - **Packaging** (-1/10) — packaging workflow not detected
-- **SAST** (0/10) — SAST tool is not run on all commits -- score normalized to 0
 - **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
+- **SAST** (0/10) — SAST tool is not run on all commits -- score normalized to 0
 
 ## 源代码
 
@@ -48,22 +48,22 @@ x install cert-manager
 
 ## 流行度
 
-- **Star**: 14,224 · **Fork**: 2,553 · **开放 issue**: 3,891 · **贡献者**: 572
+- **Star**: 14,229 · **Fork**: 2,555 · **开放 issue**: 3,896 · **贡献者**: 572
 
 ## 累计统计
 
-- **发布数**: 263 · **已合并 PR**: 4505 · **开放 PR**: 142 · **已关闭 issue**: 3740 · **开放 issue**: 151 · **提交数**: 11884
+- **发布数**: 263 · **已合并 PR**: 4506 · **开放 PR**: 147 · **已关闭 issue**: 3742 · **开放 issue**: 154 · **提交数**: 11886
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 3 | 91 | 48 | 7 | 17 | 189 |
-| last60d | 2026-10-27 | 5 | 183 | 57 | 17 | 30 | 328 |
-| 90d | 2026-09-27 | 6 | 265 | 70 | 29 | 34 | 450 |
-| last180d | 2026-06-29 | 11 | 559 | 97 | 75 | 56 | 896 |
-| 360d | 2025-12-31 | 25 | 942 | 124 | 130 | 84 | 1594 |
-| last720d | 2025-01-05 | 51 | 1433 | 136 | 322 | 117 | 2656 |
+| 30d | 2026-11-28 | 3 | 89 | 53 | 8 | 20 | 168 |
+| last60d | 2026-10-29 | 4 | 175 | 63 | 18 | 34 | 300 |
+| 90d | 2026-09-29 | 6 | 264 | 74 | 29 | 38 | 427 |
+| last180d | 2026-07-01 | 11 | 556 | 102 | 76 | 60 | 881 |
+| 360d | 2026-01-02 | 25 | 941 | 129 | 131 | 87 | 1587 |
+| last720d | 2025-01-07 | 51 | 1425 | 141 | 322 | 119 | 2653 |
 
 ## Release 资产
 
@@ -81,4 +81,4 @@ cert-manager 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261226.yml` · 2026-12-26T06:08:51Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T06:53:06Z._
