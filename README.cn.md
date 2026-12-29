@@ -31,8 +31,8 @@ x install cert-manager
 评分最低的几项:
 
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 - **SAST** (0/10) — SAST tool is not run on all commits -- score normalized to 0
+- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 
 ## 源代码
 
@@ -43,27 +43,27 @@ x install cert-manager
 ## 发布
 
 - **最新版本**: `v1.22.0` (2026-12-17)
-- **最近提交**: 2026-12-26
+- **最近提交**: 2026-12-29
 - **Release 含资产**: 2 个
 
 ## 流行度
 
-- **Star**: 14,229 · **Fork**: 2,555 · **开放 issue**: 3,896 · **贡献者**: 572
+- **Star**: 14,231 · **Fork**: 2,562 · **开放 issue**: 3,898 · **贡献者**: 572
 
 ## 累计统计
 
-- **发布数**: 263 · **已合并 PR**: 4506 · **开放 PR**: 147 · **已关闭 issue**: 3742 · **开放 issue**: 154 · **提交数**: 11886
+- **发布数**: 263 · **已合并 PR**: 4509 · **开放 PR**: 150 · **已关闭 issue**: 3742 · **开放 issue**: 156 · **提交数**: 11892
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 3 | 89 | 53 | 8 | 20 | 168 |
-| last60d | 2026-10-29 | 4 | 175 | 63 | 18 | 34 | 300 |
-| 90d | 2026-09-29 | 6 | 264 | 74 | 29 | 38 | 427 |
-| last180d | 2026-07-01 | 11 | 556 | 102 | 76 | 60 | 881 |
-| 360d | 2026-01-02 | 25 | 941 | 129 | 131 | 87 | 1587 |
-| last720d | 2025-01-07 | 51 | 1425 | 141 | 322 | 119 | 2653 |
+| 30d | 2026-11-29 | 3 | 90 | 56 | 7 | 23 | 174 |
+| last60d | 2026-10-30 | 4 | 178 | 66 | 17 | 37 | 306 |
+| 90d | 2026-09-30 | 6 | 264 | 77 | 28 | 41 | 433 |
+| last180d | 2026-07-02 | 10 | 557 | 105 | 74 | 63 | 887 |
+| 360d | 2026-01-03 | 25 | 944 | 132 | 130 | 90 | 1593 |
+| last720d | 2025-01-08 | 51 | 1428 | 144 | 322 | 121 | 2651 |
 
 ## Release 资产
 
@@ -81,4 +81,4 @@ cert-manager 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261228.yml` · 2026-12-28T06:53:06Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T07:20:21Z._
