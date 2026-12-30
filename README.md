@@ -31,8 +31,8 @@ Overall score: **8.5 / 10**
 Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
-- **SAST** (0/10) — SAST tool is not run on all commits -- score normalized to 0
 - **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
+- **SAST** (0/10) — SAST tool is not run on all commits -- score normalized to 0
 
 ## Source
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 14,231 · **Forks**: 2,562 · **Open issues**: 3,898 · **Contributors**: 572
+- **Stars**: 14,231 · **Forks**: 2,565 · **Open issues**: 3,898 · **Contributors**: 572
 
 ## Totals (cumulative)
 
-- **Releases**: 263 · **Merged PRs**: 4509 · **Open PRs**: 150 · **Closed issues**: 3742 · **Open issues**: 156 · **Commits**: 11892
+- **Releases**: 263 · **Merged PRs**: 4512 · **Open PRs**: 159 · **Closed issues**: 3747 · **Open issues**: 151 · **Commits**: 11894
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 3 | 90 | 56 | 7 | 23 | 174 |
-| last60d | 2026-10-30 | 4 | 178 | 66 | 17 | 37 | 306 |
-| 90d | 2026-09-30 | 6 | 264 | 77 | 28 | 41 | 433 |
-| last180d | 2026-07-02 | 10 | 557 | 105 | 74 | 63 | 887 |
-| 360d | 2026-01-03 | 25 | 944 | 132 | 130 | 90 | 1593 |
-| last720d | 2025-01-08 | 51 | 1428 | 144 | 322 | 121 | 2651 |
+| 30d | 2026-11-30 | 3 | 93 | 65 | 11 | 19 | 176 |
+| last60d | 2026-10-31 | 4 | 174 | 75 | 21 | 32 | 308 |
+| 90d | 2026-10-01 | 6 | 262 | 86 | 32 | 36 | 435 |
+| last180d | 2026-07-03 | 10 | 560 | 114 | 79 | 58 | 889 |
+| 360d | 2026-01-04 | 25 | 947 | 140 | 135 | 85 | 1595 |
+| last720d | 2025-01-09 | 51 | 1431 | 153 | 326 | 116 | 2651 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for cert-manager lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:20:20Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:44:59Z._
